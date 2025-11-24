@@ -61,7 +61,7 @@ namespace Listak
             }
             Console.WriteLine(patronSzamlalo + " Canon gyártmányú tintapatron van a listában");
 
-            //6
+            //10
             int sorszam = 1;
             char elozoJel = ' ';
             foreach( char jel in jelek){
@@ -75,3 +75,4 @@ namespace Listak
             }
         }
 }
+
